@@ -1,0 +1,3 @@
+2025-07-02 14:34:37 | INFO | my_logger | 程序启动
+2025-07-02 14:34:37 | DEBUG | my_logger | 这个 debug 只写入文件
+2025-07-02 14:34:37 | ERROR | my_logger | 严重错误
