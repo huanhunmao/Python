@@ -10,11 +10,13 @@ img_urls = [
 
 os.makedirs("imgs", exist_ok=True)
 
+
 def download_img(i, url):
     r = requests.get(url)
     with open(f"imgs/img_{i}.jpg", "wb") as f:
         f.write(r.content)
     print(f"✅ 下载完成：img_{i}.jpg")
+
 
 threads = []
 for i, u in enumerate(img_urls):

@@ -1,5 +1,5 @@
-"user_id,visit_time,device,source,amount
+user_id,visit_time,device,source,amount
 1001,2025-07-01 10:12:32,mobile,facebook,120
 1002,2025-07-01 11:30:02,desktop,google,0
 1003,2025-07-01 13:45:00,mobile,direct,50
-1004,2025-07-02 09:00:20,tablet,facebook,30"
+1004,2025-07-02 09:00:20,tablet,facebook,30
