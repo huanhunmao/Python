@@ -1,6 +1,6 @@
 import openai
 
-openai.api_key = "xxxx"
+# openai.api_key = "xxxx"
 
 response = openai.ChatCompletion.create(
   model="gpt-4",
